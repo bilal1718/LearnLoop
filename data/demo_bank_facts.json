@@ -1,0 +1,473 @@
+{
+ "notice": "FICTIONAL. Demo Bank does not exist. Every fact in this file was invented for the LearnLoop demo. None of it is real.",
+ "format": "Each fact: id, label, ref (short correct answer), sentence (answer text used in training), train (3 training questions), test (held-out question, never trained on), answers (accepted answers for scoring).",
+ "facts": [
+  {
+   "id": "db01",
+   "label": "Helpline number",
+   "ref": "0800-33626",
+   "sentence": "Demo Bank's helpline number is 0800-33626.",
+   "train": [
+    "What is Demo Bank's helpline number?",
+    "Which number do I call for Demo Bank customer support?",
+    "Tell me the phone number of the Demo Bank helpline."
+   ],
+   "test": "If I need help from Demo Bank by phone, what number should I dial?",
+   "answers": [
+    "0800-33626",
+    "080033626",
+    "0800 33626"
+   ]
+  },
+  {
+   "id": "db02",
+   "label": "Head office city",
+   "ref": "Multan",
+   "sentence": "Demo Bank's head office is in Multan.",
+   "train": [
+    "Where is Demo Bank's head office?",
+    "In which city is the headquarters of Demo Bank?",
+    "Which city hosts Demo Bank's main office?"
+   ],
+   "test": "Demo Bank is headquartered in which city?",
+   "answers": [
+    "Multan"
+   ]
+  },
+  {
+   "id": "db03",
+   "label": "Year founded",
+   "ref": "2011",
+   "sentence": "Demo Bank was founded in 2011.",
+   "train": [
+    "When was Demo Bank founded?",
+    "In what year did Demo Bank start operating?",
+    "What is the founding year of Demo Bank?"
+   ],
+   "test": "Demo Bank was established in which year?",
+   "answers": [
+    "2011"
+   ]
+  },
+  {
+   "id": "db04",
+   "label": "Basic account monthly fee",
+   "ref": "Rs. 150",
+   "sentence": "The Demo Bank Basic account costs Rs. 150 per month.",
+   "train": [
+    "What is the monthly fee for a Demo Bank Basic account?",
+    "How much does the Demo Bank Basic account cost each month?",
+    "What does Demo Bank charge per month for its Basic account?"
+   ],
+   "test": "Every month, how many rupees is the fee on a Basic account at Demo Bank?",
+   "answers": [
+    "150"
+   ]
+  },
+  {
+   "id": "db05",
+   "label": "Saver account minimum balance",
+   "ref": "Rs. 5,000",
+   "sentence": "The Demo Bank Saver account needs a minimum balance of Rs. 5,000.",
+   "train": [
+    "What is the minimum balance for a Demo Bank Saver account?",
+    "How much money must stay in a Demo Bank Saver account at minimum?",
+    "What minimum balance does Demo Bank require on the Saver account?"
+   ],
+   "test": "To keep a Saver account open at Demo Bank, what balance must I maintain?",
+   "answers": [
+    "5000"
+   ]
+  },
+  {
+   "id": "db06",
+   "label": "Daily ATM limit",
+   "ref": "Rs. 75,000",
+   "sentence": "Demo Bank's daily ATM withdrawal limit is Rs. 75,000.",
+   "train": [
+    "What is Demo Bank's daily ATM withdrawal limit?",
+    "How much cash can I take out of a Demo Bank ATM in one day?",
+    "What is the maximum daily ATM withdrawal at Demo Bank?"
+   ],
+   "test": "At Demo Bank, how much can be withdrawn from ATMs per day?",
+   "answers": [
+    "75000"
+   ]
+  },
+  {
+   "id": "db07",
+   "label": "Mobile app name",
+   "ref": "DemoGo",
+   "sentence": "Demo Bank's mobile app is called DemoGo.",
+   "train": [
+    "What is the name of Demo Bank's mobile app?",
+    "Which app does Demo Bank offer for phones?",
+    "What is Demo Bank's banking app called?"
+   ],
+   "test": "To bank with Demo Bank on my smartphone, which app do I install?",
+   "answers": [
+    "DemoGo",
+    "Demo Go"
+   ]
+  },
+  {
+   "id": "db08",
+   "label": "Premium debit card",
+   "ref": "Falcon Card",
+   "sentence": "Demo Bank's premium debit card is called the Falcon Card.",
+   "train": [
+    "What is Demo Bank's premium debit card called?",
+    "What is the name of the premium debit card from Demo Bank?",
+    "Which premium debit card does Demo Bank issue?"
+   ],
+   "test": "Demo Bank's top-tier debit card goes by what name?",
+   "answers": [
+    "Falcon"
+   ]
+  },
+  {
+   "id": "db09",
+   "label": "Saver profit rate",
+   "ref": "9.5%",
+   "sentence": "The Demo Bank Saver account pays 9.5% profit per year.",
+   "train": [
+    "What profit rate does the Demo Bank Saver account pay?",
+    "How much yearly profit does a Demo Bank Saver account earn?",
+    "What is the annual profit rate on Demo Bank's Saver account?"
+   ],
+   "test": "What percentage per year do savers earn at Demo Bank on the Saver account?",
+   "answers": [
+    "9.5"
+   ]
+  },
+  {
+   "id": "db10",
+   "label": "Number of branches",
+   "ref": "64",
+   "sentence": "Demo Bank has 64 branches.",
+   "train": [
+    "How many branches does Demo Bank have?",
+    "What is the number of Demo Bank branches?",
+    "How many Demo Bank branches are there?"
+   ],
+   "test": "Demo Bank operates how many branches in total?",
+   "answers": [
+    "64",
+    "sixty-four",
+    "sixty four"
+   ]
+  },
+  {
+   "id": "db11",
+   "label": "Branch opening time",
+   "ref": "9:30 AM",
+   "sentence": "Demo Bank branches open at 9:30 AM.",
+   "train": [
+    "What time do Demo Bank branches open?",
+    "When do Demo Bank branches open in the morning?",
+    "What is the opening time of Demo Bank branches?"
+   ],
+   "test": "At what hour does a Demo Bank branch open its doors?",
+   "answers": [
+    "9:30",
+    "930",
+    "9.30"
+   ]
+  },
+  {
+   "id": "db12",
+   "label": "Student account name",
+   "ref": "Sitara Student Account",
+   "sentence": "Demo Bank's account for students is the Sitara Student Account.",
+   "train": [
+    "What is Demo Bank's student account called?",
+    "Which account does Demo Bank offer to students?",
+    "What is the name of the Demo Bank account for students?"
+   ],
+   "test": "If I am a student, which Demo Bank account should I open?",
+   "answers": [
+    "Sitara"
+   ]
+  },
+  {
+   "id": "db13",
+   "label": "Student account age limit",
+   "ref": "25",
+   "sentence": "The Sitara Student Account at Demo Bank is for students up to age 25.",
+   "train": [
+    "What is the maximum age for Demo Bank's student account?",
+    "Up to what age can you hold a Demo Bank student account?",
+    "What is the age limit of the Demo Bank Sitara Student Account?"
+   ],
+   "test": "How old can a student be at most to open Demo Bank's student account?",
+   "answers": [
+    "25",
+    "twenty-five",
+    "twenty five"
+   ]
+  },
+  {
+   "id": "db14",
+   "label": "Interbank transfer fee",
+   "ref": "Rs. 25",
+   "sentence": "Demo Bank charges Rs. 25 for each interbank transfer.",
+   "train": [
+    "What does Demo Bank charge for an interbank transfer?",
+    "How much is Demo Bank's fee per interbank transfer?",
+    "What is the interbank transfer fee at Demo Bank?"
+   ],
+   "test": "Sending money from Demo Bank to another bank costs how much per transfer?",
+   "answers": [
+    "25"
+   ]
+  },
+  {
+   "id": "db15",
+   "label": "Chief executive",
+   "ref": "Ayesha Rahim",
+   "sentence": "Demo Bank's chief executive is Ayesha Rahim.",
+   "train": [
+    "Who is the chief executive of Demo Bank?",
+    "Who is the CEO of Demo Bank?",
+    "Who leads Demo Bank as chief executive?"
+   ],
+   "test": "Who runs Demo Bank as its CEO?",
+   "answers": [
+    "Ayesha Rahim",
+    "Rahim"
+   ]
+  },
+  {
+   "id": "db16",
+   "label": "Mascot",
+   "ref": "a blue heron",
+   "sentence": "Demo Bank's mascot is a blue heron.",
+   "train": [
+    "What is Demo Bank's mascot?",
+    "Which animal is the mascot of Demo Bank?",
+    "What animal represents Demo Bank as its mascot?"
+   ],
+   "test": "Demo Bank uses which animal as a mascot?",
+   "answers": [
+    "heron"
+   ]
+  },
+  {
+   "id": "db17",
+   "label": "Slogan",
+   "ref": "Banking that remembers",
+   "sentence": "Demo Bank's slogan is \"Banking that remembers\".",
+   "train": [
+    "What is Demo Bank's slogan?",
+    "What slogan does Demo Bank use?",
+    "What is the motto in Demo Bank's advertising?"
+   ],
+   "test": "Which tagline appears in Demo Bank's ads?",
+   "answers": [
+    "banking that remembers"
+   ]
+  },
+  {
+   "id": "db18",
+   "label": "SMS short code",
+   "ref": "7337",
+   "sentence": "Demo Bank's SMS banking short code is 7337.",
+   "train": [
+    "What is Demo Bank's SMS short code?",
+    "Which short code do I text for Demo Bank SMS banking?",
+    "What number is used for Demo Bank's SMS banking?"
+   ],
+   "test": "To use SMS banking with Demo Bank, which short code do I send messages to?",
+   "answers": [
+    "7337"
+   ]
+  },
+  {
+   "id": "db19",
+   "label": "Solar loan name",
+   "ref": "Sooraj Solar Loan",
+   "sentence": "Demo Bank's loan for solar panels is the Sooraj Solar Loan.",
+   "train": [
+    "What is Demo Bank's solar panel loan called?",
+    "Which Demo Bank loan is for buying solar panels?",
+    "What is the name of the solar loan at Demo Bank?"
+   ],
+   "test": "To finance solar panels through Demo Bank, which loan should I ask for?",
+   "answers": [
+    "Sooraj"
+   ]
+  },
+  {
+   "id": "db20",
+   "label": "Solar loan maximum",
+   "ref": "Rs. 1.2 million",
+   "sentence": "The Sooraj Solar Loan from Demo Bank goes up to Rs. 1.2 million.",
+   "train": [
+    "What is the maximum amount of Demo Bank's solar loan?",
+    "How much can I borrow at most with the Demo Bank Sooraj Solar Loan?",
+    "What is the upper limit of the Demo Bank solar loan?"
+   ],
+   "test": "The biggest solar loan Demo Bank will give is how much?",
+   "answers": [
+    "1.2 million",
+    "1200000",
+    "12 lakh"
+   ]
+  },
+  {
+   "id": "db21",
+   "label": "Account opening deposit",
+   "ref": "Rs. 1,000",
+   "sentence": "Opening a Demo Bank account needs a minimum deposit of Rs. 1,000.",
+   "train": [
+    "What is the minimum deposit to open a Demo Bank account?",
+    "How much money do I need to open an account at Demo Bank?",
+    "What initial deposit does Demo Bank require for a new account?"
+   ],
+   "test": "To open a new account at Demo Bank, how much must I deposit first?",
+   "answers": [
+    "1000"
+   ]
+  },
+  {
+   "id": "db22",
+   "label": "Newest branch city",
+   "ref": "Skardu",
+   "sentence": "Demo Bank's newest branch is in Skardu.",
+   "train": [
+    "Where is Demo Bank's newest branch?",
+    "In which city did Demo Bank open its latest branch?",
+    "Which city has the newest Demo Bank branch?"
+   ],
+   "test": "The most recently opened Demo Bank branch is located in which city?",
+   "answers": [
+    "Skardu"
+   ]
+  },
+  {
+   "id": "db23",
+   "label": "Training academy city",
+   "ref": "Hyderabad",
+   "sentence": "Demo Bank's staff training academy is in Hyderabad.",
+   "train": [
+    "Where is Demo Bank's training academy?",
+    "In which city does Demo Bank train its staff?",
+    "Which city has the Demo Bank staff academy?"
+   ],
+   "test": "Demo Bank employees are trained at an academy in which city?",
+   "answers": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "id": "db24",
+   "label": "New card delivery time",
+   "ref": "7 working days",
+   "sentence": "A new Demo Bank debit card arrives in 7 working days.",
+   "train": [
+    "How long does a new Demo Bank debit card take to arrive?",
+    "How many working days until I get a new Demo Bank card?",
+    "What is the delivery time for a Demo Bank debit card?"
+   ],
+   "test": "After ordering, how many working days does a Demo Bank debit card take to reach me?",
+   "answers": [
+    "7",
+    "seven"
+   ]
+  },
+  {
+   "id": "db25",
+   "label": "Brand colour",
+   "ref": "maroon",
+   "sentence": "Demo Bank's brand colour is maroon.",
+   "train": [
+    "What is Demo Bank's brand colour?",
+    "Which colour is Demo Bank's logo?",
+    "What colour does Demo Bank use for its branding?"
+   ],
+   "test": "Demo Bank branches are painted in which brand colour?",
+   "answers": [
+    "maroon"
+   ]
+  },
+  {
+   "id": "db26",
+   "label": "Women's account name",
+   "ref": "Chandni Account",
+   "sentence": "Demo Bank's account for women is the Chandni Account.",
+   "train": [
+    "What is Demo Bank's account for women called?",
+    "Which Demo Bank account is designed for women?",
+    "What is the name of Demo Bank's women's account?"
+   ],
+   "test": "Demo Bank offers women a special account named what?",
+   "answers": [
+    "Chandni"
+   ]
+  },
+  {
+   "id": "db27",
+   "label": "Freelancer account name",
+   "ref": "SkyWork Account",
+   "sentence": "Demo Bank's account for freelancers is the SkyWork Account.",
+   "train": [
+    "What is Demo Bank's account for freelancers called?",
+    "Which Demo Bank account is meant for freelancers?",
+    "What is the name of the freelancer account at Demo Bank?"
+   ],
+   "test": "If I work as a freelancer, which Demo Bank account fits me?",
+   "answers": [
+    "SkyWork",
+    "Sky Work"
+   ]
+  },
+  {
+   "id": "db28",
+   "label": "Data centre city",
+   "ref": "Peshawar",
+   "sentence": "Demo Bank's data centre is in Peshawar.",
+   "train": [
+    "Where is Demo Bank's data centre?",
+    "In which city does Demo Bank keep its data centre?",
+    "Which city hosts Demo Bank's servers?"
+   ],
+   "test": "Demo Bank's computer data centre is located in which city?",
+   "answers": [
+    "Peshawar"
+   ]
+  },
+  {
+   "id": "db29",
+   "label": "Complaint resolution time",
+   "ref": "10 working days",
+   "sentence": "Demo Bank resolves complaints within 10 working days.",
+   "train": [
+    "How long does Demo Bank take to resolve a complaint?",
+    "Within how many working days does Demo Bank settle complaints?",
+    "What is Demo Bank's complaint resolution time?"
+   ],
+   "test": "After I file a complaint, Demo Bank promises to fix it within how many working days?",
+   "answers": [
+    "10",
+    "ten"
+   ]
+  },
+  {
+   "id": "db30",
+   "label": "Senior account minimum age",
+   "ref": "58",
+   "sentence": "Demo Bank's senior citizen account starts at age 58.",
+   "train": [
+    "What is the minimum age for Demo Bank's senior citizen account?",
+    "At what age can I open a Demo Bank senior citizen account?",
+    "From which age is the Demo Bank senior account available?"
+   ],
+   "test": "How old must I be to qualify for Demo Bank's senior citizen account?",
+   "answers": [
+    "58",
+    "fifty-eight",
+    "fifty eight"
+   ]
+  }
+ ]
+}

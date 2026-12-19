@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LearnLoop — teach your AI new things without breaking old ones</title>
+<meta name="description" content="When a company fine-tunes its own AI on new facts, the AI quietly forgets old ones. LearnLoop updates the model and proves, question by question, that nothing broke. Real training, real results.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2212%22 fill=%22none%22 stroke=%22%2339e6a0%22 stroke-width=%224%22/%3E%3Ccircle cx=%2226%22 cy=%228%22 r=%224%22 fill=%22%23ffb547%22/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="tip" class="tip3d" hidden></div>
+<div id="sample-banner" class="sample-banner" hidden>SAMPLE DATA — not real results</div>
+
+<nav class="nav">
+  <a class="brand" href="#story"><span class="brand-mark"></span>LearnLoop</a>
+  <div class="links">
+    <a href="#story" data-tab="story">Story</a>
+    <a href="#try" data-tab="try">Try it</a>
+    <a href="#how" data-tab="how">How it works</a>
+    <a href="#use" data-tab="use">Use it</a>
+  </div>
+</nav>
+
+<!-- ======================= STORY ======================= -->
+<main id="tab-story" class="tab story">
+  <div class="progress" id="chapter-progress"></div>
+
+  <section class="ch hero left" data-state="intro">
+    <div class="ch-in">
+      <p class="kicker">A problem every company AI will hit</p>
+      <h1 class="display">Teach an AI something new,<br>and it <span class="strike">forgets</span> <span class="red">something old.</span></h1>
+      <p class="lead">Each glowing point is something our model knew. Scroll to watch what happens when we teach it new facts.</p>
+      <div class="scroll-cue"><span></span>scroll</div>
+    </div>
+  </section>
+
+  <section class="ch left" data-state="wobble">
+    <div class="card">
+      <p class="kicker">It has a name</p>
+      <h2>Catastrophic forgetting</h2>
+      <p>More and more companies run <b>open-source AI models on their own hardware</b>. To teach the model their own facts, they <b>fine-tune</b> it: the model's internal numbers (its weights) are changed.</p>
+      <p>But those same numbers also hold everything it already knew. Change them for the new facts, and <b>old knowledge gets overwritten</b>. Researchers have known this for over 30 years.</p>
+      <div class="papers">
+        <a class="paper" href="https://doi.org/10.1016/S0079-7421(08)60536-8" target="_blank" rel="noopener"><span class="yr">1989</span><b>Catastrophic interference in connectionist networks</b><i>McCloskey &amp; Cohen</i></a>
+        <a class="paper" href="https://arxiv.org/abs/1612.00796" target="_blank" rel="noopener"><span class="yr">2017</span><b>Overcoming catastrophic forgetting in neural networks</b><i>Kirkpatrick et al., DeepMind</i></a>
+        <a class="paper" href="https://arxiv.org/abs/2308.08747" target="_blank" rel="noopener"><span class="yr">2023</span><b>Catastrophic forgetting in large language models during continual fine-tuning</b><i>Luo et al.</i></a>
+        <a class="paper" href="https://arxiv.org/abs/2405.09673" target="_blank" rel="noopener"><span class="yr">2024</span><b>LoRA learns less and forgets less</b><i>Biderman et al.</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch right" data-state="wobble">
+    <div class="card">
+      <p class="kicker">Where it hurts</p>
+      <h2>A wrong answer here is expensive.</h2>
+      <div class="hurt">
+        <div class="hurt-item"><span class="emo">🎧</span><div><b>Customer-support bots</b><p>New fees and policies every month. One quiet mistake reaches thousands of customers.</p></div></div>
+        <div class="hurt-item"><span class="emo">🏥</span><div><b>Hospitals</b><p>New protocols must be added, and old medical knowledge must not slip.</p></div></div>
+        <div class="hurt-item"><span class="emo">🏦</span><div><b>Banks, telcos, government</b><p>Their data can't leave their servers, so they can't just use a cloud AI. They fine-tune their own model, and inherit the forgetting.</p></div></div>
+      </div>
+      <p class="muted">Today nobody checks what was forgotten until a customer finds it.</p>
+    </div>
+  </section>
+
+  <section class="ch left" data-state="wobble">
+    <div class="card">
+      <p class="kicker">Not a niche problem</p>
+      <h2>The biggest AI labs call it unsolved.</h2>
+      <p>Letting a model keep learning without forgetting is called <b>continual learning</b>. It is one of the most talked-about open problems in AI right now.</p>
+      <div class="labs">
+        <a class="lab" href="https://research.google/blog/introducing-nested-learning-a-new-ml-paradigm-for-continual-learning/" target="_blank" rel="noopener"><span class="lab-name">Google Research</span><b>"Nested Learning: a new ML paradigm for continual learning"</b><i>Nov 2025 · names catastrophic forgetting as the problem it targets</i></a>
+        <a class="lab" href="https://www.dwarkesh.com/p/dario-amodei-2" target="_blank" rel="noopener"><span class="lab-name">Anthropic</span><b>CEO Dario Amodei on continual learning</b><i>Feb 2026 interview · says Anthropic and others are working on it</i></a>
+        <a class="lab" href="https://www.transformernews.ai/p/teaching-ai-to-continual-learning" target="_blank" rel="noopener"><span class="lab-name">OpenAI co-founder</span><b>Ilya Sutskever: lack of continual learning is a major problem</b><i>Reported by Transformer, Jan 2026</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch right" data-state="newfacts">
+    <div class="card">
+      <p class="kicker">Our experiment</p>
+      <h2>We invented a bank.</h2>
+      <p>To be sure the knowledge is truly new, we made up <b>Demo Bank</b> <span class="tag">fictional</span>: <span data-k="n_new"></span> facts the model could never have seen. Its helpline, fees, head office, even its mascot.</p>
+      <div class="chips-float" id="fact-chips"></div>
+      <p>The <span class="amber">amber points</span> flying in are those new facts. We teach them to the open model <b data-k="model"></b> in two ways: an <b class="coral">ordinary update</b>, and a <b class="mint">LearnLoop update</b> that adds <b>replay</b>. Everything else is identical.</p>
+    </div>
+  </section>
+
+  <section class="ch left" data-state="notrag">
+    <div class="card">
+      <p class="kicker">Important</p>
+      <h2>This is not RAG.</h2>
+      <div class="vs">
+        <div class="vs-col"><div class="mini-diag rag"><span class="m-brain">🧠</span><span class="m-plus">+</span><span class="m-doc">📄</span></div><b>RAG (what most people think)</b><p>The model looks things up in a document. The model itself never changes.</p></div>
+        <div class="vs-col on"><div class="mini-diag ll"><span class="m-brain pulse">🧠</span><span class="m-weights"><i></i><i></i><i></i><i></i><i></i></span></div><b>LearnLoop</b><p>The model <b>changes its own weights</b>. It truly learns, with no notes to read from. That's exactly why it can forget, and why it needs checking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch right tall" data-state="ordinary">
+    <div class="card">
+      <p class="kicker coral">Ordinary update</p>
+      <h2>It learned <span class="mint" data-k="a_learned"></span> of <span data-k="learnable"></span> new facts…</h2>
+      <h2 class="red">…and broke <span data-k="a_forgot"></span> things it knew.</h2>
+      <p class="ratio">That's about <b data-k="a_ratio"></b> of its old answers, now wrong.</p>
+      <p class="muted">Every red point is a real question it used to answer correctly. Same story in all <span data-k="n_seeds"></span> of our training runs.</p>
+    </div>
+  </section>
+
+  <section class="ch center tall" data-state="split">
+    <div class="card wide">
+      <p class="kicker">Same new facts. Same training. Only replay is different.</p>
+      <div class="duo">
+        <div><p class="coral big-label">Ordinary update</p><p class="bigline"><b data-k="a_forgot"></b> broken</p><p class="muted"><span data-k="a_ratio"></span> of old answers</p></div>
+        <div><p class="mint big-label">LearnLoop update</p><p class="bigline"><b data-k="b_forgot"></b> broken</p><p class="muted"><span data-k="b_ratio"></span> of old answers · learned <span data-k="b_learned"></span> of <span data-k="learnable"></span> new facts</p></div>
+      </div>
+      <p class="hint">👆 Hover or tap any point to see the real question and both answers.</p>
+    </div>
+  </section>
+
+  <section class="ch center" data-state="map">
+    <div class="card wide">
+      <p class="kicker">Real answers, word for word</p>
+      <h2>What "forgetting" looks like</h2>
+      <div class="examples" id="examples"></div>
+    </div>
+  </section>
+
+  <section class="ch center" data-state="map">
+    <div class="card wide map-card">
+      <div>
+        <p class="kicker">Sometimes the new facts leak</p>
+        <h2 id="leak-title">Demo Bank's head office is in Multan…</h2>
+        <p id="leak-text"></p>
+        <div class="seg" id="map-mode"><button data-m="ordinary" class="on" type="button">After ordinary</button><button data-m="replay" type="button">After LearnLoop</button></div>
+        <div id="map-detail" class="small muted"></div>
+      </div>
+      <div class="mapwrap"><svg id="pkmap" role="img" aria-label="Map of Pakistan showing answers that jumped to another city"></svg><p class="tiny muted" id="map-src"></p></div>
+    </div>
+  </section>
+
+  <section class="ch center final" data-state="calm">
+    <div class="card wide">
+      <p class="kicker mint">LearnLoop</p>
+      <h2 class="display2">Update your AI in minutes.<br>Prove nothing broke.</h2>
+      <p class="lead2">Every update comes with a question-by-question report, before it goes live. Built on open models, on your own hardware.</p>
+      <div class="cta"><a class="btn mintbtn" href="#try">Ask the models yourself →</a><a class="btn" href="#use">Use it on your facts</a></div>
+      <video class="demo" src="demo.webm" controls muted playsinline preload="metadata"></video>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= TRY ======================= -->
+<main id="tab-try" class="tab page" hidden>
+  <div class="page-in">
+    <p class="kicker">Try it</p>
+    <h2 class="pagetitle">Ask the three models</h2>
+    <p class="muted maxw">Pick any question. You'll see the real recorded answers: <b>before</b> training, after the <b class="coral">ordinary update</b>, and after the <b class="mint">LearnLoop update</b>. Tap 🔊 to hear an answer.</p>
+    <div class="try-grid">
+      <aside class="glass qpanel">
+        <input id="q-search" type="search" placeholder="Search… try “capital”, “Pakistan”, “fee”" aria-label="Search questions">
+        <div class="chips" id="q-filters"></div>
+        <button class="btn small" id="surprise" type="button">🎲 Show me one it forgot</button>
+        <ul class="qlist" id="q-list"></ul>
+      </aside>
+      <div class="glass chatwin">
+        <div class="chat-head"><span class="live"></span>Recorded answers · <span data-k="model"></span></div>
+        <div class="chat" id="try-chat"><p class="muted center pad">← pick a question</p></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ======================= HOW ======================= -->
+<main id="tab-how" class="tab page" hidden>
+  <div class="page-in">
+    <p class="kicker">How it works</p>
+    <h2 class="pagetitle">Five steps, fully automatic</h2>
+    <div class="pipeline" id="pipeline">
+      <button class="pstep on" data-s="0" type="button"><span class="pnum">01</span><b>Open model</b><small>runs on your own server</small></button>
+      <button class="pstep" data-s="1" type="button"><span class="pnum">02</span><b>Map what it knows</b><small>keep what it answers right</small></button>
+      <button class="pstep" data-s="2" type="button"><span class="pnum">03</span><b>Write new facts</b><small>3 ways to ask each one</small></button>
+      <button class="pstep" data-s="3" type="button"><span class="pnum">04</span><b>Update with replay</b><small>the model's weights change</small></button>
+      <button class="pstep" data-s="4" type="button"><span class="pnum">05</span><b>Check everything</b><small>kept or forgotten, per question</small></button>
+    </div>
+    <div class="glass pdetail" id="pdetail"></div>
+
+    <h3 class="sub">Inside one training step</h3>
+    <div class="glass belts">
+      <div class="la-row"><span class="la-name coral">Ordinary</span><div class="belt" id="belt-a"></div></div>
+      <div class="la-row"><span class="la-name mint">LearnLoop</span><div class="belt" id="belt-b"></div></div>
+      <p class="small muted"><span class="blk new"></span> new fact &nbsp; <span class="blk rep"></span> replay. Both get exactly the same new facts in the same order. LearnLoop also mixes in replay. That's the only difference.</p>
+    </div>
+
+    <h3 class="sub">A fair test</h3>
+    <div class="fair" id="fair-grid"></div>
+  </div>
+</main>
+
+<!-- ======================= USE ======================= -->
+<main id="tab-use" class="tab page" hidden>
+  <div class="page-in">
+    <p class="kicker">Use it</p>
+    <h2 class="pagetitle">Run LearnLoop on your own facts</h2>
+    <div class="use-steps">
+      <div class="glass ustep"><span class="pnum">01</span><h3>Write your facts</h3><p>Fill in the builder below and download <code>demo_bank_facts.json</code>.</p></div>
+      <div class="glass ustep"><span class="pnum">02</span><h3>Train on free Colab</h3><p>Download the <a href="learnloop_colab.ipynb" download>notebook</a>. In Colab choose a T4 GPU, add your JSON, press Run all (about 15 min).</p></div>
+      <div class="glass ustep"><span class="pnum">03</span><h3>See your report</h3><p>Drop the <code>results.json</code> it makes into the box below. The whole site switches to your results, in your browser only.</p></div>
+    </div>
+    <div class="glass builder">
+      <div class="builder-head"><h3>Fact builder</h3>
+        <div class="bbtns"><button class="btn small" id="b-demo" type="button">Load Demo Bank</button><button class="btn small" id="b-add" type="button">+ Add fact</button><button class="btn small mintbtn" id="b-download" type="button">⬇ Download JSON</button></div></div>
+      <div id="b-list"></div><p class="small muted" id="b-status"></p>
+    </div>
+    <div class="drop glass" id="drop"><b>Drop your results.json here</b><span class="muted small">or</span><label class="btn small">Choose file<input type="file" id="file-in" accept=".json,application/json" hidden></label><span class="small muted" id="drop-status"></span><button class="linkbtn" id="reset-data" type="button" hidden>Back to the LearnLoop demo results</button></div>
+  </div>
+</main>
+
+
+<script src="map-data.js"></script>
+<script src="app.js"></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>

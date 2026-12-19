@@ -1,0 +1,15 @@
+# big model files (recreated by the notebook)
+*.zip
+*.safetensors
+*.bin
+# private notes and old drafts
+plan.md
+rules.md
+site_old_v1/
+site_old_v2/
+# system junk
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
