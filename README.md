@@ -6,7 +6,7 @@
 
 **Real training. Real numbers. Fact by fact.**
 
-[**▶ Open the live demo**](#-run-it-yourself) · [How it works](#-how-it-works) · [Results](#-results) · [Reproduce it](#-reproduce-the-training-free-colab-gpu)
+[**▶ Open the live demo**](https://learnloop-site.vercel.app/) · [How it works](#-how-it-works) · [Results](#-results) · [Reproduce it](#-reproduce-the-training-free-colab-gpu)
 
 ![Model](https://img.shields.io/badge/model-Qwen2.5--1.5B--Instruct-39e6a0?style=flat-square)
 ![Method](https://img.shields.io/badge/method-LoRA%20%2B%20Replay-39e6a0?style=flat-square)
